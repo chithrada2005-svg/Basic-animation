@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:2em;
+}
+.box{
+    width:80px;
+    height:80px;
+    animation:box1 infinite 2s;
+}
+.box i{
+    font-size:80px;
+    color:black;
+}
+@keyframes box1{
+    0%,100%{
+        opacity:0;
+    }
+    50%{
+        opacity:1;
+    }
+}
+.box2{
+    width:80px;
+    height:80px;
+    animation:box2 infinite alternate 1s;
+}
+.box2 i{
+    font-size:80px;
+    color:orange;
+}
+@keyframes box2{
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform:rotate(360deg);
+    }
+}
+.box3{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    animation:box3 infinite 2s;
+}
+.box3 i{
+    font-size:80px;
+    color:blue;
+}
+@keyframes box3{
+    0%,100%{
+        transform:translateY(0px);
+        box-shadow: 0 5px 0 rgb(138, 114, 190);
+    }
+    50%{
+        transform:translateY(-50px);
+        box-shadow:none;
+    }
+}
+.box4{
+    width:80px;
+    height:80px;
+    animation:box4 infinite 2s;
+}
+.box4 i{
+    font-size:80px;
+    color:green;
+}
+@keyframes box4{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.5);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+.box5{
+    width:100px;
+    height:60px;
+    animation:box5 infinite 2s;
+    border-radius:50px;
+}
+.box5 i{
+    font-size:100px;
+    color:purple;
+}
+@keyframes box5{
+    0%{
+        transform:translateX(0px);
+    }
+    50%{
+        transform:translateX(100px);
+    }
+    100%{
+        transform:translateX(0px);
+    }
+}
